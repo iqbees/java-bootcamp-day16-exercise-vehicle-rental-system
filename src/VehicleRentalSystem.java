@@ -48,7 +48,7 @@ public class VehicleRentalSystem {
                         continue;
                     }
 
-                    Car car = new Car(carModel, rentalDays);
+                    Vehicle car = new Car(carModel, rentalDays);
 
                     rentedVehicles.add(car);
 
@@ -71,7 +71,7 @@ public class VehicleRentalSystem {
                         continue;
                     }
 
-                    Bike bike = new Bike(bikeBrand, rentalHours);
+                    Vehicle bike = new Bike(bikeBrand, rentalHours);
 
                     rentedVehicles.add(bike);
 
@@ -94,7 +94,7 @@ public class VehicleRentalSystem {
                         continue;
                     }
 
-                    Truck truck = new Truck(truckType, rentalWeeks);
+                    Vehicle truck = new Truck(truckType, rentalWeeks);
 
                     rentedVehicles.add(truck);
 
