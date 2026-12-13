@@ -51,6 +51,8 @@ public class VehicleRentalSystem {
                     Car car = new Car(carModel, rentalDays);
 
                     rentedVehicles.add(car);
+
+                    car.displayDetails();
                     break;
                 case 2:
                     System.out.print("Enter Bike Brand: ");
@@ -72,6 +74,8 @@ public class VehicleRentalSystem {
                     Bike bike = new Bike(bikeBrand, rentalHours);
 
                     rentedVehicles.add(bike);
+
+                    bike.displayDetails();
                     break;
                 case 3:
                     System.out.print("Enter Truck Type: ");
@@ -93,6 +97,8 @@ public class VehicleRentalSystem {
                     Truck truck = new Truck(truckType, rentalWeeks);
 
                     rentedVehicles.add(truck);
+
+                    truck.displayDetails();
                     break;
                 case 4:
                     for (Vehicle vehicle : rentedVehicles) {
