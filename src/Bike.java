@@ -3,9 +3,9 @@ public class Bike implements Vehicle {
     private static final double HOURLY_RATE = 10.0;
 
     private String brand;
-    private double rentalHours;
+    private int rentalHours;
 
-    public Bike(String brand, double rentalHours) {
+    public Bike(String brand, int rentalHours) {
         this.brand = brand;
         this.rentalHours = rentalHours;
     }
@@ -18,11 +18,11 @@ public class Bike implements Vehicle {
         this.brand = brand;
     }
 
-    public double getRentalHours() {
+    public int getRentalHours() {
         return rentalHours;
     }
 
-    public void setRentalHours(double rentalHours) {
+    public void setRentalHours(int rentalHours) {
         this.rentalHours = rentalHours;
     }
 
